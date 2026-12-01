@@ -8,6 +8,7 @@ See my CV [here](https:///emulrenin.github.io/EM_CV.pdf).
 Before coming to Emory, I completed B.A.'s in mathematics and philosophy at the University of South Florida in 2023. My undergraduate advisor was Professor [Brendan Nagle](https://www.usf.edu/arts-sciences/departments/mathematics-statistics/people/faculty/brendan-nagle.aspx).
 
 ### Publications and preprints
+  - A. Basu, E. Mulrenin, Chr. Reiher, V. Rodl, M. Sales, and M. Schacht, *Ramsey sets which are not canonically Ramsey*, preprint. [[arXiv]](https://arxiv.org/abs/2611.41764)
   - E. Mulrenin and C. Pohoata, *On some off-diagonal hypergraph Ramsey problems*, preprint. [[arXiv]](https://arxiv.org/abs/2611.32594)
   - D. Dobak and E. Mulrenin, *Recursive upper bounds for the vertex online Ramsey game with applications to hypergraph Ramsey numbers*, preprint. [[arXiv]](https://arxiv.org/abs/2605.16607)
   - R. Miyazaki, E. Mulrenin, C. Pohoata, and M. Zheng, *Improved Ramsey bounds for generalized Schur equations*, preprint. [[arXiv]](https://arxiv.org/abs/2605.15147)
